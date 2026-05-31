@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2000/xaml"
+             x:Class="AppConsumo.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="25">
+
+            <Label Text="Marca do Veículo" FontSize="18" />
+            <Entry x:Name="EntryMarca" Placeholder="Digite a marca (Ex: Chevrolet)" />
+
+            <Label Text="Modelo do Veículo" FontSize="18" />
+            <Entry x:Name="EntryModelo" Placeholder="Digite o modelo (Ex: Onix)" />
+
+            <Button Text="Calcular Combustível" Clicked="OnCalcularClicked" />
+
+            <Label x:Name="LabelResultado" FontSize="16" FontAttributes="Bold" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
